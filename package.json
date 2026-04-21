@@ -1,0 +1,10 @@
+{
+  "name": "handar",
+  "version": "0.1.0",
+  "private": true,
+  "description": "AR hand-tracking + neon visual effects (MediaPipe HandLandmarker + Canvas2D)",
+  "scripts": {
+    "dev": "npx --yes serve . -p 3000",
+    "start": "npx --yes serve . -p 3000"
+  }
+}

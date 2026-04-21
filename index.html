@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>HandAR — Neon Hand FX</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <div id="app">
+    <video id="video" autoplay playsinline muted></video>
+    <canvas id="canvas"></canvas>
+
+    <div id="hud">
+      <div class="stat"><span class="label">Hands</span><span id="hand-count">0</span></div>
+      <div class="stat"><span class="label">Points</span><span id="point-count">0</span></div>
+      <div class="stat"><span class="label">Open Hand</span><span id="open-hand">0%</span></div>
+      <div class="stat"><span class="label">FPS</span><span id="fps">0</span></div>
+    </div>
+
+    <div id="themes" role="tablist">
+      <button data-theme="rainbow">Rainbow</button>
+      <button data-theme="cyberpunk" class="active">Cyberpunk</button>
+      <button data-theme="lava">Lava</button>
+      <button data-theme="ocean">Ocean</button>
+      <button data-theme="galaxy">Galaxy</button>
+    </div>
+
+    <div id="status">Requesting camera…</div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
